@@ -1,0 +1,7 @@
+//up to 10 words:
+    
+   lorem10
+                
+//up to "n" words:
+   lorem"n"
+
